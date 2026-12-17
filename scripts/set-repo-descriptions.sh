@@ -20,12 +20,12 @@ set_desc() {
 }
 
 # --- Pinned (priority) ---
-set_desc WinScanner "Local Windows vulnerability & hardening scanner in C#/.NET — registry/WMI audits, threat matching, JSON reports"
+set_desc WinScanner "Windows vulnerability & hardening scanner in C#/.NET — registry/WMI audits, threat matching, JSON reports"
 set_desc CPP_Modules "1337/42 C++ modules — OOP, STL, templates, inheritance, and modern C++ exercises"
-set_desc WebServ "HTTP/1.1 web server from scratch in C++ — sockets, request parsing, routing, CGI"
+set_desc WebServ "HTTP/1.1 web server from scratch in C++ — sockets, parsing, routing, and CGI"
 set_desc Arachnida "Python OSINT toolkit — recursive web spider + EXIF/metadata analyzer (scorpion)"
 set_desc Inception "Docker sysadmin lab — custom LEMP stack with hardened Nginx TLS edge"
-set_desc LibroStanza "Full-stack bookstore: React, Spring Boot, PostgreSQL, Vault, ModSecurity WAF, Prometheus/Grafana"
+set_desc LibroStanza "Secured full-stack bookstore — React, Spring Boot, PostgreSQL, Vault, ModSecurity WAF, Prometheus/Grafana"
 
 # --- Profile / site ---
 set_desc ACH4Q "GitHub profile — cybersecurity student @ 1337/UM6P · labs, tooling, contacts"
