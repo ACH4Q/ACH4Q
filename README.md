@@ -1,38 +1,123 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=1800&pause=80&color=2600F7&background=110CFF00&vCenter=true&multiline=true&height=135&lines=Hello+Friend+!;Do+Not+Panic;root%E3%89%BFkali)-%5B~%5D+;%23++cat+flag.txt;ACH4Q+is+here+!!!" alt="Typing SVG" /></a>
-
+<!--
+  ACH4Q — GitHub profile
+  Hacker-terminal aesthetic · keep graphs · real contacts
+-->
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ACH4Q&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ACH4Q&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0F0F&width=435&lines=My+skills+!!!" alt="Typing SVG" /></a>
 
+```diff
++ root@ACH4Q:~# whoami
+  Achaq Mohammed Amine
++ root@ACH4Q:~# id
+  uid=1337(ACH4Q) gid=cyber(students) groups=offensive,devops,builders
+```
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&multiline=true&width=680&height=90&lines=Cybersecurity+student+%40+1337+%2F+UM6P;Pentest+%C2%B7+AD+%2F+Windows+%C2%B7+Web+%C2%B7+Automation;Building+labs.+Breaking+safely.+Writing+fixes." alt="Typing SVG" />
+</a>
 
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-</div>
-
-
-###
-
-<div align="left">
-  
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
- 
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-
+**Offensive security · Windows / AD · Web & Docker labs · Automation tooling**
 
 </div>
 
-###
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0702FF&width=435&lines=welcome+to+my+badges+!!!!!" alt="Typing SVG" /></a>
-[![machaq's 42 stats](https://badge.mediaplus.ma/water/machaq)](https://github.com/oakoudad/badge42)
-<br clear="both">
+---
 
+### `/contact`
 
+<div align="center">
 
+[![Email](https://img.shields.io/badge/Email-achaqmohammedamine1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:achaqmohammedamine1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ach4q-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ach4q)
+[![GitHub](https://img.shields.io/badge/GitHub-ACH4Q-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ACH4Q)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ach4q.github.io-00FF9C?style=for-the-badge&logo=githubpages&logoColor=black)](https://ach4q.github.io)
+[![Phone](https://img.shields.io/badge/Phone-0770211681-111111?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+212770211681)
+
+`mailto:achaqmohammedamine1@gmail.com` · `linkedin.com/in/ach4q` · `0770211681` · Tangier / Morocco · 1337 BG
+
+</div>
+
+---
+
+### `/stats`
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ACH4Q&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9" height="160" alt="ACH4Q GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ACH4Q&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" height="160" alt="Top languages" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ACH4Q&theme=radical&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="GitHub streak" />
+</div>
+
+---
+
+### `/skills`
+
+```bash
+# languages
+C · C++ · C# (.NET) · Python · Bash · PowerShell · SQL
+
+# offensive / security
+Active Directory labs · Web/Network pentest · Metasploit · OSINT
+Windows registry / WMI auditing · OWASP · Vault · ModSecurity WAF
+
+# systems / devops
+Linux (Debian/Alpine) · Docker · Nginx · CI/CD foundations
+Prometheus · Grafana · Git
+```
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="28" alt="linux" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="28" alt="bash" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="28" alt="c" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="28" alt="cpp" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="28" alt="csharp" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="28" alt="python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="28" alt="docker" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="28" alt="nginx" />
+</div>
+
+---
+
+### `/pinned` — what to open first
+
+| Repo | Mission |
+|------|---------|
+| **[WinScanner](https://github.com/ACH4Q/WinScanner)** | Windows vuln & hardening scanner (C# / registry / WMI) |
+| **[Arachnida](https://github.com/ACH4Q/Arachnida)** | Web recon spider + EXIF/metadata OSINT toolkit |
+| **[WebServ](https://github.com/ACH4Q/WebServ)** | HTTP/1.1 server from scratch in C++ |
+| **[Inception](https://github.com/ACH4Q/Inception)** | Hardened multi-service Docker / LEMP lab |
+| **[CPP_Modules](https://github.com/ACH4Q/CPP_Modules)** | 1337 / 42 C++ modules |
+| **[LibroStanza](https://github.com/ACH4Q/LibroStanza)** | Full-stack app with Vault, WAF, Prometheus/Grafana |
+
+---
+
+### `/badge42`
+
+<div align="center">
+
+[![machaq's 42 stats](https://badge.mediaplus.ma/water/machaq)](https://profile.intra.42.fr)
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+[+] Authorization required for every scan.
+[+] Labs first. Production never without ROE.
+[+] Still learning. Always shipping.
+```
+
+`echo "Thanks for dropping by." && exit 0`
+
+</div>
