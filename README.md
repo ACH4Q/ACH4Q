@@ -30,9 +30,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ach4q-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ach4q)
 [![GitHub](https://img.shields.io/badge/GitHub-ACH4Q-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ACH4Q)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ach4q.github.io-00FF9C?style=for-the-badge&logo=githubpages&logoColor=black)](https://ach4q.github.io)
-[![Phone](https://img.shields.io/badge/Phone-0770211681-111111?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+212770211681)
 
-`mailto:achaqmohammedamine1@gmail.com` · `linkedin.com/in/ach4q` · `0770211681` · Tangier / Morocco · 1337 BG
+`mailto:achaqmohammedamine1@gmail.com` · `linkedin.com/in/ach4q` · Tangier / Morocco · 1337 BG
 
 </div>
 
