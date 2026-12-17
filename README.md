@@ -1,6 +1,6 @@
 <!--
   ACH4Q — GitHub profile
-  Hacker-terminal aesthetic · keep graphs · real contacts
+  Hacker-terminal aesthetic · graphs · contacts · badge42
 -->
 
 <div align="center">
@@ -31,7 +31,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ACH4Q-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ACH4Q)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ach4q.github.io-00FF9C?style=for-the-badge&logo=githubpages&logoColor=black)](https://ach4q.github.io)
 
-`mailto:achaqmohammedamine1@gmail.com` · `linkedin.com/in/ach4q` · Tangier / Morocco · 1337 BG
+`achaqmohammedamine1@gmail.com` · `linkedin.com/in/ach4q` · Tangier / Morocco · 1337 BG
 
 </div>
 
@@ -53,18 +53,11 @@
 
 ### `/skills`
 
-```bash
-# languages
-C · C++ · C# (.NET) · Python · Bash · PowerShell · SQL
-
-# offensive / security
-Active Directory labs · Web/Network pentest · Metasploit · OSINT
-Windows registry / WMI auditing · OWASP · Vault · ModSecurity WAF
-
-# systems / devops
-Linux (Debian/Alpine) · Docker · Nginx · CI/CD foundations
-Prometheus · Grafana · Git
-```
+| Layer | Stack |
+|:------|:------|
+| **Languages** | C · C++ · C# (.NET) · Python · Bash · PowerShell · SQL |
+| **Offensive / security** | Active Directory labs · Web/Network pentest · Metasploit · OSINT · Windows registry / WMI auditing · OWASP · Vault · ModSecurity WAF |
+| **Systems / DevOps** | Linux (Debian/Alpine) · Docker · Nginx · CI/CD foundations · Prometheus · Grafana · Git |
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="28" alt="linux" />
@@ -86,7 +79,7 @@ Prometheus · Grafana · Git
 
 ---
 
-### `/pinned` — what to open first
+### `/pinned`
 
 | Repo | Mission |
 |------|---------|
@@ -103,7 +96,12 @@ Prometheus · Grafana · Git
 
 <div align="center">
 
-[![machaq's 42 stats](https://badge.mediaplus.ma/water/machaq)](https://profile.intra.42.fr)
+<!-- Format from https://github.com/oakoudad/badge42 — theme: greenbinary -->
+[![machaq's 42 stats](https://badge.mediaplus.ma/greenbinary/machaq)](https://github.com/oakoudad/badge42)
+
+<br/>
+
+<sub>Generated with <a href="https://github.com/oakoudad/badge42">oakoudad/badge42</a> · theme <code>greenbinary</code> · login <code>machaq</code></sub>
 
 </div>
 
@@ -116,7 +114,5 @@ Prometheus · Grafana · Git
 [+] Labs first. Production never without ROE.
 [+] Still learning. Always shipping.
 ```
-
-`echo "Thanks for dropping by." && exit 0`
 
 </div>
